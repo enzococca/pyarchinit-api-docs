@@ -7,6 +7,23 @@
 
 ---
 
+## [5.21.0-alpha] — 2026-12-05
+
+### Italiano
+
+**PCSS «LLM as a service» fra i fornitori AI** — branch `Stratigraph_00001`, commit `6d577af1`.
+
+- **`modules/utility/llm_providers.py`** — `LLMProvider.PCSS` (`"pcss"`) con `PROVIDER_DEFAULTS[PCSS]` (`base_url="https://llm.hpc.psnc.pl/v1"`, chiave richiesta, ripiego `bielik:11b`, `llama3:70b`); nuove `uses_own_endpoint(provider)` e `LLMConfig.uses_own_endpoint` (tutti tranne OpenAI e Anthropic); `_compatible_models(api_key, base_url, timeout, embeddings=False)` legge `/models` di un servizio OpenAI-compatibile; `cloud_vision_capable` riconosce i modelli PCSS che leggono immagini dal nome; `discover_embedding_models`, `build_embeddings` ed `embeddings_signature` usano i modelli di embedding di PCSS; chiave in `pcss_api_key.txt`.
+- **`modules/utility/llm_selector_widget.py`** — voce «PCSS – LLM as a service (Cloud)».
+- **`tabs/US_USM.py`** — le tre catene `ChatOpenAI` passano `base_url` secondo `uses_own_endpoint` invece che solo ai locali.
+- Test: `tests/utility/test_llm_pcss.py` (7 nuovi); 413 test sui file toccati passati.
+
+### English
+
+New OpenAI-compatible cloud provider `LLMProvider.PCSS` (PCSS LiteLLM, `https://llm.hpc.psnc.pl/v1`) with model discovery from `/v1/models`, PCSS embeddings for RAG, and `LLMConfig.uses_own_endpoint`, which now decides when hand-built `ChatOpenAI` chains get a `base_url`, so non-OpenAI cloud keys never reach api.openai.com.
+
+---
+
 ## [v4.9.21] — 2026-10-28
 
 ### Italiano
