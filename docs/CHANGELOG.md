@@ -7,6 +7,23 @@
 
 ---
 
+## [5.31.0-alpha] — 2026-12-21
+
+### Italiano
+
+**I messaggi della gestione cantiere in 11 lingue** — branch `Stratigraph_00001`, commit `28a61593`.
+
+- **`modules/utility/site_management_messages.py`** (nuovo) — `MESSAGES` (81 voci × 11 lingue), `sm_text(lang, key, **values)`; usato da `tabs/Presenze.py`, `Personale.py`, `Budget.py`, `Attrezzature.py`, `Cantiere.py`.
+- **`modules/utility/pyarchinit_dem_visualizer.py`** — `GROUP_NAMES`, `group_name_for(lang)`, `find_computo_group(root, name)`; tolte `GROUP_NAME_IT` e `GROUP_NAME_EN`.
+- Il motivo di un caricamento fallito ora si mostra (`on_pushButton_connect_pressed` delle quattro schede).
+- Test: `test_site_management_messages.py` (60); suite 3964 passati, nessun fallimento nuovo.
+
+### English
+
+One 11-language message catalogue for the five site-management forms; the DEM layer group is named in the user's language, reusing a group already in the project; load failures are now shown.
+
+---
+
 ## [5.30.0-alpha] — 2026-12-21
 
 ### Italiano
