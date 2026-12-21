@@ -7,6 +7,28 @@
 
 ---
 
+## [5.28.0-alpha] — 2026-12-21
+
+### Italiano
+
+**Nove difetti delle schede trovati scrivendo il dizionario dei campi** — branch `Stratigraph_00001`, commit `c84dce11`.
+
+- **`tabs/Inv_Materiali.py`** — `TABLE_FIELDS` e `set_LIST_REC_TEMP` con `schedatore`, `date_scheda`, `punto_rinv`, `negativo_photo`, `diapositiva`; nuovi `_set_date_scheda`, `_get_date_scheda`, `_list_field_value`, `_empty_scheda_fields`.
+- **`tabs/UT.py`** — `_lingua_prefix`, `thesaurus_rows_for_language`: il thesaurus 12.x vale con ogni variante della lingua.
+- **`tabs/Tma.py`** — `nsc` conservato; colonne di audit compilate; `check_for_duplicate` confronta testo con testo (PostgreSQL).
+- **`modules/db/sqlite_db_updater.py`** — `fauna_us_link_statements(with_us_uuid=True, with_id_us=True)`, `fauna_has_cascade_fk(conn)`, `SQLiteDBUpdater.backfill_fauna_us_link`; **`postgres_db_updater.py`** — `PostgresDbUpdater.backfill_fauna_us_link`; colonna `fauna_table.us_uuid` (struttura, entità `FAUNA`, updater, modelli, SQL).
+- **`tabs/Fauna.py`** — `scegli_us_collegata(form, scelta, salvata, candidate)`, `us_collegata`, `_fauna_cascade_fk`.
+- **`tabs/Deteta.py`** — `on_pushButton_m_1…7_pressed` (Kimmerle 2008, maschi).
+- **`tabs/Cantiere.py`, `tabs/Presenze.py`, `tabs/Attrezzature.py`** — insiemi dei termini con i predefiniti 14.3/14.5; «Registra Oggi» dal thesaurus.
+- **`tabs/Thesaurus.py`** — nomi dei codici Individui 8.1–8.5, 801.801. **`modules/utility/pyarchinit_exp_USsheet_pdf.py`** — campioni stampati secondo l'etichetta della scheda.
+- Test: 7 file nuovi; suite 3795 passati, nessun fallimento nuovo.
+
+### English
+
+Nine form fixes (finds, UT, TMA, Fauna, age at death, site management, individual thesaurus names, US PDF samples). Only schema change: `fauna_table.us_uuid`, added on first connection and backfilled where unambiguous; `id_us` is never written under an `ON DELETE CASCADE` foreign key.
+
+---
+
 ## [5.21.0-alpha] — 2026-12-05
 
 ### Italiano
