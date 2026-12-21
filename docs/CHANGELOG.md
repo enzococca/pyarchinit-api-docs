@@ -7,6 +7,25 @@
 
 ---
 
+## [5.30.0-alpha] — 2026-12-21
+
+### Italiano
+
+**Il thesaurus delle schede in 11 lingue, ore e costo in Presenze** — branch `Stratigraph_00001`, commit `318756b7`.
+
+- **`modules/db/forms_thesaurus.py`** (nuovo) — `LANGUAGES`, `entries(languages=None)`, `present_lists(rows)`, `missing_entries(present, all_entries=None)`, `PRESENT_SQL`; dati in `modules/db/thesaurus_data/forms_<lingua>.json` (796 voci × 11 lingue).
+- **`modules/db/sqlite_db_updater.py`** — `SQLiteDBUpdater.update_forms_thesaurus()`, `_forms_thesaurus_missing()`; **`postgres_db_updater.py`** — `PostgresDbUpdater.update_forms_thesaurus()`.
+- **`modules/db/pyarchinit_db_manager.py`** — `thesaurus_lingua_prefix(lingua)`, `thesaurus_lingua_condition(column, lingua)`, `dedupe_thesaurus_rows(rows, lingua)`; `query_bool` e `query_thesaurus_batch` confrontano la lingua per le prime due lettere.
+- **`tabs/Presenze.py`** — `ore_da_orari`, `costo_da_tariffe`; pulsanti rapidi su un record nuovo. **`pyarchinitPlugin.py`** — `CANTIERE_ACTION_NAMES`, `cantiere_action_names(lang=None)`. Dizionari delle etichette in 11 lingue in `tabs/Cantiere.py`, `Budget.py`, `Personale.py`, `Attrezzature.py`, `DemPlotDialogs.py`.
+- `sql/add_fauna_thesaurus_complete.sql` rigenerato dai dati (le righe straniere erano disallineate dal 13.11).
+- Test: 5 file nuovi; suite 3904 passati, nessun fallimento nuovo.
+
+### English
+
+The forms' controlled vocabulary (796 entries) in all 11 languages, added to existing SQLite and PostgreSQL databases only for lists a language lacks; thesaurus lookups match any spelling of a language; Presenze computes hours and cost; site-management labels and toolbar names in 11 languages.
+
+---
+
 ## [5.29.0-alpha] — 2026-12-21
 
 ### Italiano
