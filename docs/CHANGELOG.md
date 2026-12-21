@@ -7,6 +7,27 @@
 
 ---
 
+## [5.29.0-alpha] — 2026-12-21
+
+### Italiano
+
+**Il polacco come le altre lingue, thesaurus del cantiere su PostgreSQL** — branch `Stratigraph_00001`, commit `fe4ac962`.
+
+- **`modules/db/site_management_thesaurus.py`** (nuovo) — `SITE_MANAGEMENT_THESAURUS`, 484 voci 14.1–14.7 in 11 lingue, fonte unica per i due updater.
+- **`modules/db/ut_thesaurus.py`** (nuovo) — `UT_THESAURUS`, 374 voci 12.1–12.7 in 11 lingue (aggiunte pl_PL, ro_RO, pt_PT, el_GR).
+- **`modules/db/sqlite_db_updater.py`** — `SQLiteDBUpdater._seed_thesaurus(entries)`, `SQLiteDBUpdater.ut_thesaurus_language_missing()`; tolte le uscite «già abbastanza voci». **`postgres_db_updater.py`** — `PostgresDbUpdater._seed_thesaurus(entries)` (un solo `INSERT … SELECT … WHERE NOT EXISTS`, contatore rimesso in pari); corretto `_execute_sql` chiamato con un dict (le voci 14.x non entravano mai).
+- **`modules/utility/tutorials_registry.py`** (nuovo) — `TUTORIALS`: elenco unico dei tutorial (11 lingue × 38), usato da `TutorialViewerDialog.TUTORIALS_METADATA` e dal pannello laterale.
+- **`tabs/Thesaurus.py`** — `is_tma_table()`, `TMA_HIERARCHY_LEVELS`, `_tma_parent_from_combo`, `_clear_parent_selections`; `code_descriptions` in 11 lingue per tutti i 163 codici.
+- **`tabs/Fauna.py`** (lingue ro, pt, el, pl), **`tabs/Cantiere.py`** (colori del PDF con `IN_USE_TERMS` / `MAINTENANCE_TERMS` / `DECOMMISSIONED_TERMS`).
+- s3dgraphy resta `1.6.0.dev197`: la dev219 (stratigraph-server) dà ai grafi di un sito uno slug e toglie `inclusi`, `attivita`, `struttura` dalla mappatura US; si aspetta il mapping pyArchInit.
+- Test: 4 file nuovi; suite 3868 passati, nessun fallimento nuovo.
+
+### English
+
+Polish now behaves like every other language (thesaurus code names in 11 languages, UT values in pl/ro/pt/el, Fauna lookups); the site-management thesaurus finally reaches PostgreSQL from a single shared source; one tutorial registry for viewer and side panel; TMA hierarchy in the Thesaurus form; s3dgraphy kept at dev197 pending the pyArchInit mapping.
+
+---
+
 ## [5.28.0-alpha] — 2026-12-21
 
 ### Italiano
