@@ -7,6 +7,18 @@
 
 ---
 
+## [5.33.4-alpha] — 2026-12-23
+
+### Italiano
+
+**Vocabolario d'esempio** — branch `Stratigraph_00001`, commit `4162efdf`: tolto «Strato di crollo» da US 2.4, perché in 2.3 c'è «Crollo».
+
+### English
+
+Example vocabulary: "Collapse layer" removed from US list 2.4; "Collapse" is in list 2.3.
+
+---
+
 ## [5.33.3-alpha] — 2026-12-23
 
 ### Italiano
