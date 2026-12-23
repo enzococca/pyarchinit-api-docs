@@ -7,6 +7,25 @@
 
 ---
 
+## [5.32.0-alpha] — 2026-12-23
+
+### Italiano
+
+**Il thesaurus è del progetto: ripiego fra lingue e «Aggiungi traduzione»** — branch `Stratigraph_00001`, commit `c9367320`.
+
+- **`modules/db/thesaurus_lookup.py`** (nuovo) — `dropdown_rows(rows, lingua, dedupe=None)`, `fallback_rows(native, others, wanted)`, `translations(row, rows)`, `fallback_language(text, tables=None)`.
+- **`modules/db/thesaurus_example.py`** (nuovo) — `catalogue()`, `concept_keys(...)`, `suggestion(...)`, `entries_missing_in(rows)`; script `fill_example_thesaurus.py`, `remove_example_thesaurus.py`.
+- **`modules/utility/thesaurus_fallback_view.py`** (`mark_form`, `mark_combo`, `FallbackDelegate`), **`thesaurus_messages.py`** (`th_text`), **`gui/thesaurus_translation_dialog.py`** (`ThesaurusTranslationDialog`).
+- **`pyarchinit_db_manager.py`** — `thesaurus_rows(nome_tabella, tipologia_sigla=None, parent_sigla=None)`; `query_bool` e `query_thesaurus_batch` restituiscono anche le voci di ripiego.
+- **Tolti** dai due updater: `update_forms_thesaurus`, `update_ut_thesaurus`, `update_site_management_thesaurus`, `update_fauna_thesaurus`, `update_pottery_thesaurus`; da `forms_thesaurus`: `present_lists`, `missing_entries`, `PRESENT_SQL`. Il plugin non scrive più voci nel thesaurus.
+- Test: suite 4030 passati, nessun fallimento nuovo.
+
+### English
+
+The thesaurus belongs to the project: the database updaters no longer write entries, new databases start empty and the example vocabulary (11 languages) lives only in the example database. Drop-downs also show entries that exist only in another language; new "Add translation" dialog.
+
+---
+
 ## [5.31.0-alpha] — 2026-12-21
 
 ### Italiano
