@@ -7,6 +7,18 @@
 
 ---
 
+## [5.33.3-alpha] — 2026-12-23
+
+### Italiano
+
+**Scheda TMA: foto dalla 10.8, disegni dalla 10.9; vocabolario d'esempio** — branch `Stratigraph_00001`, commit `6d46135c`. `Tma.setup_documentation_delegates` legge le due liste giuste, con ripiego sulla 10.9 per chi ha riempito solo quella. `Thesaurus.list_names()`: nomi di 10.8 (tipo foto) e 10.9 (tipo disegno) ripristinati. Vocabolario d'esempio: voci US da 2.3 a 2.4, 2.7 completata, tipi di tomba in 7.4, 10.5 = nomi di scavo (dati del progetto).
+
+### English
+
+TMA form: photo types from list 10.8, drawing types from 10.9, with a fallback for projects that filled only 10.9. Example vocabulary corrections; list 10.5 holds excavation names.
+
+---
+
 ## [5.33.2-alpha] — 2026-12-23
 
 ### Italiano
