@@ -7,6 +7,18 @@
 
 ---
 
+## [5.33.2-alpha] — 2026-12-23
+
+### Italiano
+
+**Vocabolario d'esempio: voci nella lista giusta** — branch `Stratigraph_00001`, commit `c8e81aa4`. Tolti i «Reperto …» da US 2.3; cavi, materiali eterogenei ed elemento in cemento in 2.4; grumi di manganese in 2.15; classi ceramiche in 3.2; `Thesaurus.list_names()`: scambiati i nomi di TMA 10.8 (tipo disegno) e 10.9 (tipo foto). Nessun effetto sui thesaurus dei progetti.
+
+### English
+
+Example vocabulary entries moved to the right lists; names of TMA lists 10.8 and 10.9 swapped. Project thesauri are untouched.
+
+---
+
 ## [5.33.1-alpha] — 2026-12-23
 
 ### Italiano
