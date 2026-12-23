@@ -7,6 +7,18 @@
 
 ---
 
+## [5.33.1-alpha] — 2026-12-23
+
+### Italiano
+
+**Scheda Thesaurus: tolta la ricerca automatica su vast-lab.org** — branch `Stratigraph_00001`, commit `bacfc4d5`. Tolto `find_text` da `tabs/Thesaurus.py`: il sito risponde «403 Forbidden» alle richieste del plugin.
+
+### English
+
+Thesaurus form: removed the automatic vast-lab.org lookup (`find_text`), which now fails with "403 Forbidden".
+
+---
+
 ## [5.33.0-alpha] — 2026-12-23
 
 ### Italiano
