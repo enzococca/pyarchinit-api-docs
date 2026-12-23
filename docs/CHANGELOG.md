@@ -7,6 +7,25 @@
 
 ---
 
+## [5.33.0-alpha] — 2026-12-23
+
+### Italiano
+
+**«Importa da SKOS» nella scheda Thesaurus** — branch `Stratigraph_00001`, commit `a098d43e`.
+
+- **`modules/db/skos_import.py`** (nuovo) — `read_lists(text)` → `SkosList`/`SkosConcept`; `plan(skos_list, rows, languages)` → `Proposal` con stato `new`, `translation`, `different`, `ambiguous`, `present` (non scrive niente); `apply(manager, proposals)` → `(aggiunte, sostituite)`, in una transazione, con il contatore PostgreSQL in pari.
+- **`modules/utility/turtle_reader.py`** (nuovo) — `read_turtle(text, base="")`, `Literal`, `Iri`, `TurtleError`; nessuna dipendenza nuova, niente nodi anonimi né collezioni.
+- **`gui/thesaurus_skos_dialog.py`** (nuovo) — `ThesaurusSkosDialog`, `download(url)` con la rete e il proxy di QGIS.
+- **`tabs/Thesaurus.py`** — `list_names()` (nomi delle liste, prima dentro `charge_n_sigla`), `on_pushButton_import_skos_pressed`.
+- Vocabolario d'esempio: la sigla «%» della lista 3.10 è ora `PCT`.
+- Test: `test_skos_import.py` (SQLite e PostgreSQL).
+
+### English
+
+New "Import from SKOS" in the Thesaurus form: brings the pyArchInit lists published in `ExtendedMatrix/vocabularies` into the project thesaurus, with list and language choice and a preview; only selected and confirmed entries are written, in one transaction.
+
+---
+
 ## [5.32.0-alpha] — 2026-12-23
 
 ### Italiano
