@@ -7,6 +7,18 @@
 
 ---
 
+## [5.33.5-alpha] — 2026-12-29
+
+### Italiano
+
+**«Importa da SKOS»** — branch `Stratigraph_00001`, commit `fa0b4ceb`: le voci ritirate dal vocabolario pubblicato (`owl:deprecated`) non si propongono più; aggiunta la scheda UT (liste 12.1–12.7). Nella scheda Thesaurus c'è il nome della lista 12.7, che mancava.
+
+### English
+
+"Import from SKOS" skips entries withdrawn from the published vocabulary (`owl:deprecated`) and covers the UT sheet (lists 12.1–12.7). The Thesaurus form now names list 12.7.
+
+---
+
 ## [5.33.4-alpha] — 2026-12-23
 
 ### Italiano
