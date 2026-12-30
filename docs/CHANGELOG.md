@@ -7,6 +7,23 @@
 
 ---
 
+## [5.34.1-alpha] — 2026-12-30
+
+### Italiano
+
+**Scheda US secondo l'unità, misure scrivibili, quote dal DEM** — branch `Stratigraph_00001`, commit `9f5860ad`.
+
+- `modules.utility.us_form_by_type`: `show_for_unit_type` mostra solo i dati che riguardano l'unità tipo; quello che contiene un valore resta visibile. `set_up_measures` e `MeasureValidator` rendono scrivibili le misure, con punto o virgola.
+- `modules.utility.us_form_texts`: titoli delle linguette e pulsanti in 11 lingue.
+- `modules.utility.us_elevations`: `gis_elevations` legge quota minima e massima dai punti dell'unità.
+- `modules.gis.dem_elevations`: `find_points` e `write_elevations` riempiono i punti senza quota da un DEM; `fill_new_points` la dà ai punti che si disegnano. Finestra in `gui.dem_elevations_dialog`, dalla scheda US, dal menu e dalla barra.
+
+### English
+
+The SU form follows the unit type (`us_form_by_type.show_for_unit_type`); measures can be typed in; tab titles and buttons in 11 languages (`us_form_texts`). `us_elevations.gis_elevations` reads the min and max elevation from the unit's points. `modules.gis.dem_elevations` fills points without elevation from a DEM, and newly drawn ones on request (window: `gui.dem_elevations_dialog`).
+
+---
+
 ## [5.34.0-alpha] — 2026-12-30
 
 ### Italiano
