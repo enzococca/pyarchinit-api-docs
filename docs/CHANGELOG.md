@@ -7,6 +7,20 @@
 
 ---
 
+## [5.34.2-alpha] — 2026-12-30
+
+### Italiano
+
+**Scheda US: conta solo l'unità tipo** — branch `Stratigraph_00001`, commit `6d0ae28b`.
+
+- `modules.utility.us_form_by_type`: `show_for_unit_type` decide solo dal tipo; con `with_values=True` mostra anche ciò che è nascosto ma contiene un valore (pulsante «Ci sono altri dati: mostra»). `tidy_layouts` dà lo scorrimento alle linguette alte e impedisce alla rotella di cambiare le tendine.
+
+### English
+
+`show_for_unit_type` follows the unit type alone; `with_values=True` also shows hidden parts that hold a value. `tidy_layouts` makes tall tabs scroll and keeps the wheel from changing combo boxes.
+
+---
+
 ## [5.34.1-alpha] — 2026-12-30
 
 ### Italiano
