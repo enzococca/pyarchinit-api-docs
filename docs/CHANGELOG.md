@@ -7,6 +7,26 @@
 
 ---
 
+## [5.34.0-alpha] — 2026-12-30
+
+### Italiano
+
+**Stanze con s3dgraphy dev254, rapporti nella lingua del sito** — branch `Stratigraph_00001`, commit `5f9cda8f`.
+
+- `modules.s3dgraphy.em_export`: `_declare_language` scrive la lingua delle schede sullo studio.
+- `modules.s3dgraphy.sync.graph_ingestor`: `_in_the_language_of_the_site` riscrive i rapporti nella lingua della scheda, del sito o del file (prima tornavano in italiano); `_fit_checklist` rimette la documentazione com'è scritta, in 11 lingue.
+- `modules.stratigraph.room_records`: `keeps_records_in_data` riconosce le stanze riempite prima della 5.34, che restano nella loro forma. Nelle stanze nuove le colonne della scheda sono nodi e archi.
+- Tolti `room_client.deliver_site`, `modules.s3dgraphy.room.us_ops` e `modules.s3dgraphy.room.site_rows`.
+- Vocabolario d'esempio: la lista ceramica 11.6 contiene le classi.
+
+Chi lavora nella stessa stanza deve usare la stessa versione.
+
+### English
+
+Rooms with s3dgraphy dev254; relations keep the language of the site when an em.json or a room is read back (`_declare_language`, `_in_the_language_of_the_site`), instead of turning Italian. Documentation ticks and references come back as written in 11 languages. New rooms hold the record's columns as nodes and edges; rooms filled earlier are recognised (`keeps_records_in_data`) and keep their form. Removed: `room_client.deliver_site`, `room.us_ops`, `room.site_rows`. Example pottery list 11.6 holds classes. Everyone in the same room must use the same version.
+
+---
+
 ## [5.33.5-alpha] — 2026-12-29
 
 ### Italiano
