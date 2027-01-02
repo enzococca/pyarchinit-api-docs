@@ -7,6 +7,22 @@
 
 ---
 
+## [5.34.3-alpha] — 2027-01-02
+
+### Italiano
+
+**s3dgraphy dev260, componenti dei muri, siti a saggi** — branch `Stratigraph_00001`, commit `d4ab6868`.
+
+- `modules.s3dgraphy.components` (nuovo): `is_component` e `unit_of_components` riconoscono laterizi, pietra e legante di un muro (`COMP`, `serCOMP`, `COMPD`, `serCOMPD`). Seguono la loro unità e non fanno schede.
+- `modules.stratigraph.room_sync.three_way`: il concetto di una parola in conflitto, o cambiata solo nella stanza, non viene inviato.
+- `modules.s3dgraphy.em_export`: il file di un sito a saggi si riconosce anche dal luogo «sito».
+
+### English
+
+New `modules.s3dgraphy.components`: the components of a wall follow their unit and make no record. `three_way` no longer sends the concept of a word in conflict. A multi-trench file is recognised from its site place too.
+
+---
+
 ## [5.34.2-alpha] — 2026-12-30
 
 ### Italiano
